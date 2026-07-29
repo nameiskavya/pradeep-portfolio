@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pradeep Kumar Varanasi — Executive Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F1E6;
+    --tint:#EFE4CE;
+    --ink:#221E19;
+    --navy:#1B3554;
+    --navy-2:#132A46;
+    --slate:#6E6152;
+    --rule:#E4D7BC;
+    --rust:#B04E2C;
+    --blue:#2E5F94;
+    --rail-w:264px;
+    --measure:700px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{transition:none !important; animation:none !important;} }
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:'Public Sans',sans-serif; font-size:16px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Frank Ruhl Libre',serif; margin:0; color:var(--navy); font-weight:600;}
+  em{font-style:italic; color:var(--blue);}
+  a{color:var(--blue); text-decoration:none; border-bottom:1px solid rgba(46,95,148,0.3);}
+  a:hover{border-color:var(--blue);}
+  ::selection{background:var(--rust); color:#fff;}
+
+  /* ---------------- RAIL ---------------- */
+  .rail{
+    position:fixed; top:0; left:0; bottom:0; width:var(--rail-w);
+    background:var(--navy-2); color:#DCD3BF;
+    padding:52px 38px; display:flex; flex-direction:column; justify-content:space-between;
+  }
+  .avatar-rail{
+    width:52px; height:52px; border-radius:50%; overflow:hidden;
+    background:var(--navy); color:#fff; border:2px solid var(--rust);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Frank Ruhl Libre',serif; font-size:16px; font-weight:600; margin-bottom:20px;
+  }
+  .avatar-rail img{width:100%; height:100%; object-fit:cover; display:block;}
+  .rail-top .mark{font-size:11px; letter-spacing:0.16em; text-transform:uppercase; color:var(--rust); font-weight:700; margin-bottom:10px;}
+  .rail-top .name{font-family:'Frank Ruhl Libre',serif; font-size:21px; font-weight:600; line-height:1.32; color:#fff; margin-bottom:44px;}
+  .rail nav ol{list-style:none; margin:0; padding:0;}
+  .rail nav li{margin-bottom:15px;}
+  .rail nav a{font-size:13px; color:#9C9078; border:none; display:flex; gap:11px; align-items:baseline; transition:color 0.2s ease;}
+  .rail nav a .num{font-size:11px; color:#5C5340; width:16px; flex-shrink:0; font-weight:700;}
+  .rail nav a:hover, .rail nav a.active{color:#fff;}
+  .rail nav a.active .num{color:var(--rust);}
+  .rail-bottom{font-size:11.5px; color:#8C8168; line-height:1.75;}
+  .rail-bottom a{color:#C7BFA6; border-bottom:1px solid rgba(199,191,166,0.3);}
+  .rail-bottom a:hover{color:var(--rust); border-color:var(--rust);}
+  .resume-btn{
+    display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700;
+    color:var(--navy); background:var(--rust); border:none; border-radius:3px;
+    padding:11px 16px; margin-bottom:22px; width:100%; text-align:left; text-decoration:none;
+  }
+  .resume-btn:hover{background:#C15E3B; border-bottom:none;}
+  .resume-btn svg{flex-shrink:0;}
+
+  @media (max-width:980px){ .rail{display:none;} }
+
+  /* ---------------- MAIN ---------------- */
+  main{margin-left:var(--rail-w);}
+  @media (max-width:980px){ main{margin-left:0;} }
+
+  .topbar{
+    display:none; background:var(--navy-2); color:#fff; padding:14px 28px;
+    font-size:14px; font-weight:700; letter-spacing:0.01em;
+    justify-content:space-between; align-items:center;
+  }
+  @media (max-width:980px){ .topbar{display:flex;} }
+  .topbar a{font-size:12px; font-weight:700; color:var(--navy); background:var(--rust); border:none; border-radius:3px; padding:8px 12px;}
+
+  .page{max-width:calc(var(--measure) + 220px); margin:0 auto; padding:0 44px;}
+
+  /* ---------------- TITLE ---------------- */
+  .titlepage{
+    padding:96px 0 64px; display:grid; grid-template-columns:auto 1.3fr 1fr; gap:40px;
+    align-items:end; border-bottom:1px solid var(--rule);
+  }
+  @media(max-width:820px){ .titlepage{grid-template-columns:1fr;} }
+  .avatar-hero{
+    width:118px; height:118px; border-radius:50%; overflow:hidden; flex-shrink:0;
+    background:var(--navy); color:#fff; border:3px solid var(--rust);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Frank Ruhl Libre',serif; font-size:36px; font-weight:600; margin-bottom:6px;
+  }
+  .avatar-hero img{width:100%; height:100%; object-fit:cover; display:block;}
+  @media(max-width:820px){ .avatar-hero{margin-bottom:22px;} }
+  .doctype{font-size:12px; letter-spacing:0.18em; text-transform:uppercase; color:var(--blue); font-weight:700; margin-bottom:22px;}
+  h1.title{font-size:clamp(38px,5.4vw,60px); line-height:1.06; margin:0 0 18px;}
+  .subtitle{font-size:18px; color:var(--slate); max-width:480px;}
+  .stat-card{border:1px solid var(--rule); border-left:3px solid var(--rust); padding:26px; background:var(--tint);}
+  .stat-card .row{display:flex; justify-content:space-between; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--rule);}
+  .stat-card .row:last-child{border-bottom:none;}
+  .stat-card .num{font-family:'Frank Ruhl Libre',serif; font-size:26px; color:var(--navy); font-weight:600;}
+  .stat-card .lbl{font-size:12px; color:var(--slate); text-align:right; max-width:150px;}
+
+  /* ---------------- INTRO ---------------- */
+  .intro-block{padding:60px 0 76px; border-bottom:1px solid var(--rule);}
+  .intro-block p{max-width:var(--measure); font-size:18px; line-height:1.75;}
+  .intro-block p + p{margin-top:18px;}
+  .cred-line{margin-top:28px; font-size:13px; color:var(--slate); display:flex; flex-wrap:wrap; gap:8px 16px;}
+  .cred-line span{padding:5px 12px; border:1px solid var(--rule); border-radius:3px; background:var(--tint); color:var(--navy); font-weight:600; font-size:12px;}
+
+  /* ---------------- SECTION SHELL ---------------- */
+  section{padding:80px 0;}
+  section.tint{background:var(--tint); margin:0 -44px; padding:80px 44px;}
+  .sec-label{font-size:12px; letter-spacing:0.16em; text-transform:uppercase; color:var(--blue); font-weight:700; margin-bottom:14px;}
+  h2.sec-title{font-size:clamp(25px,3vw,32px); margin:0 0 42px;}
+
+  /* ---------------- TIMELINE ---------------- */
+  .timeline{position:relative; padding:34px 4px 6px;}
+  .timeline-axis{position:relative; height:2px; background:var(--rule);}
+  .timeline-axis .fill{position:absolute; top:0; left:0; height:2px; background:var(--blue); width:0%; transition:width 1.3s ease;}
+  .timeline-points{display:flex; justify-content:space-between;}
+  .tpoint{position:relative; flex:1; display:flex; justify-content:center;}
+  .tpoint .marker{position:absolute; top:-31px; width:12px; height:12px; border-radius:50%; background:var(--rust); border:2px solid var(--paper); box-shadow:0 0 0 1.5px var(--rust);}
+  .tpoint-label{margin-top:24px; text-align:center; max-width:150px;}
+  .tpoint-year{font-size:12px; color:var(--blue); font-weight:700;}
+  .tpoint-role{font-size:12.5px; color:var(--navy); margin-top:5px; font-weight:700; line-height:1.35;}
+  .tpoint-org{font-size:11.5px; color:var(--slate); margin-top:3px;}
+  @media (max-width:760px){ .timeline{display:none;} .timeline-mobile{display:block !important;} }
+  .timeline-mobile{display:none;}
+  .tm-row{display:flex; gap:16px; padding:16px 0; border-bottom:1px solid var(--rule);}
+  .tm-row:last-child{border-bottom:none;}
+  .tm-year{font-size:12px; color:var(--blue); font-weight:700; width:64px; flex-shrink:0; padding-top:2px;}
+  .tm-role{font-size:13.5px; font-weight:700; color:var(--navy);}
+  .tm-org{font-size:12.5px; color:var(--slate); margin-top:2px;}
+
+  /* ---------------- CASE STUDIES ---------------- */
+  .case{padding:0; margin-bottom:56px;}
+  .case:last-child{margin-bottom:0;}
+  .case-tag{font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--rust); font-weight:700; margin-bottom:8px;}
+  .case-title{font-family:'Frank Ruhl Libre',serif; font-size:22px; color:var(--navy); font-weight:600; margin:0 0 14px;}
+  .case-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media(max-width:700px){ .case-grid{grid-template-columns:1fr;} }
+  .case-grid h4{font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--slate); font-weight:700; margin:0 0 6px;}
+  .case-grid p{font-size:14.5px; color:var(--ink); line-height:1.6; margin:0;}
+
+  /* ---------------- EXPERIENCE ---------------- */
+  .role{padding:36px 0; border-top:1px solid var(--rule); border-left:2px solid transparent; padding-left:20px; margin-left:-20px;}
+  .role:hover{border-left-color:var(--rust);}
+  .role:first-child{border-top:none; padding-top:0;}
+  .role-head{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:6px 20px;}
+  .role-title{font-family:'Frank Ruhl Libre',serif; font-size:21px; font-weight:600; color:var(--navy);}
+  .role-dates{font-size:12.5px; color:var(--rust); font-weight:700; white-space:nowrap;}
+  .role-org{font-size:13.5px; color:var(--blue); margin-top:4px; font-weight:600;}
+  .role-remit{font-size:15.5px; color:var(--slate); font-style:italic; margin:12px 0 16px; max-width:var(--measure);}
+  .role ul{margin:0; padding-left:20px; max-width:var(--measure);}
+  .role li{margin-bottom:10px; font-size:15px; line-height:1.6;}
+  .role li strong{color:var(--navy); font-weight:700;}
+
+  /* ---------------- EXPERTISE ---------------- */
+  .expertise-cols{display:grid; grid-template-columns:repeat(2,1fr); gap:40px 60px;}
+  @media(max-width:700px){.expertise-cols{grid-template-columns:1fr;}}
+  .expertise-cat h3{font-family:'Public Sans',sans-serif; font-size:11.5px; letter-spacing:0.09em; text-transform:uppercase; color:var(--navy); font-weight:700; margin:0 0 4px;}
+  .expertise-cat .underline{width:28px; height:2px; background:var(--rust); margin-bottom:14px;}
+  .expertise-cat ul{list-style:none; margin:0; padding:0;}
+  .expertise-cat li{font-size:15px; padding:7px 0;}
+
+  /* ---------------- CREDENTIALS ---------------- */
+  .cred-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px;}
+  @media(max-width:700px){.cred-grid{grid-template-columns:1fr;}}
+  .cred-block h3{font-size:11.5px; letter-spacing:0.09em; text-transform:uppercase; color:var(--navy); font-weight:700; margin:0 0 4px;}
+  .cred-block .underline{width:28px; height:2px; background:var(--rust); margin-bottom:16px;}
+  .cred-row{display:flex; justify-content:space-between; gap:16px; padding:14px 0; border-bottom:1px solid var(--rule);}
+  .cred-row:last-child{border-bottom:none;}
+  .cred-name{font-size:16px; font-weight:700; color:var(--navy);}
+  .cred-sub{font-size:12.5px; color:var(--slate); margin-top:3px;}
+  .cred-date{font-size:12px; color:var(--rust); font-weight:700; white-space:nowrap; padding-top:2px;}
+
+  /* ---------------- CLOSING ---------------- */
+  .closing{padding:88px 0 110px;}
+  .closing h2{font-size:clamp(27px,3.6vw,38px); max-width:560px; margin:0 0 38px;}
+  .sign-rule{width:64px; height:3px; background:var(--rust); margin-bottom:36px;}
+  .contact-grid{display:grid; grid-template-columns:repeat(3,auto); gap:40px; margin-bottom:64px;}
+  @media(max-width:700px){.contact-grid{grid-template-columns:1fr;}}
+  .contact-item .lbl{font-size:11px; text-transform:uppercase; letter-spacing:0.08em; color:var(--slate); margin-bottom:8px; display:block; font-weight:700;}
+  .contact-item a{font-size:15px; color:var(--navy); border-bottom:1px solid var(--rule); font-weight:600;}
+  .contact-item a:hover{color:var(--blue); border-color:var(--blue);}
+  .colophon{font-size:12px; color:var(--slate); border-top:1px solid var(--rule); padding-top:22px;}
+
+  .reveal{opacity:0; transform:translateY(14px); transition:opacity 0.7s ease, transform 0.7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>P. K. Varanasi — Executive Profile</span>
+  <a href="assets/Pradeep_Kumar_Varanasi_Resume.pdf" download>Résumé</a>
+</div>
+
+<aside class="rail">
+  <div class="rail-top">
+    <div class="avatar-rail">
+      <img src="assets/photo.jpg" alt="Pradeep Kumar Varanasi">
+    </div>
+    <div class="mark">Executive Profile</div>
+    <div class="name">Pradeep Kumar<br>Varanasi</div>
+    <nav>
+      <ol>
+        <li><a href="#profile" class="raillink"><span class="num">01</span>Profile</a></li>
+        <li><a href="#timeline" class="raillink"><span class="num">02</span>Career Timeline</a></li>
+        <li><a href="#casestudies" class="raillink"><span class="num">03</span>Case Studies</a></li>
+        <li><a href="#experience" class="raillink"><span class="num">04</span>Experience</a></li>
+        <li><a href="#expertise" class="raillink"><span class="num">05</span>Expertise</a></li>
+        <li><a href="#credentials" class="raillink"><span class="num">06</span>Credentials</a></li>
+        <li><a href="#contact" class="raillink"><span class="num">07</span>Contact</a></li>
+      </ol>
+    </nav>
+  </div>
+  <div class="rail-bottom">
+    <a class="resume-btn" href="assets/Pradeep_Kumar_Varanasi_Resume.pdf" download>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+      Download Résumé
+    </a>
+    Edmonton, Alberta, Canada<br>
+    <a href="mailto:pradeepkvaranasi@gmail.com">pradeepkvaranasi@gmail.com</a>
+  </div>
+</aside>
+
+<main>
+  <div class="page">
+
+    <div class="titlepage">
+      <div class="avatar-hero">
+        <img src="assets/photo.jpg" alt="Pradeep Kumar Varanasi">
+      </div>
+      <div>
+        <div class="doctype">Programme Delivery — Executive Profile</div>
+        <h1 class="title">Pradeep Kumar Varanasi</h1>
+        <p class="subtitle">Senior Delivery Lead &amp; Business Analyst — <em>global banking and regulatory programmes</em></p>
+      </div>
+      <div class="stat-card reveal">
+        <div class="row"><span class="num">22+</span><span class="lbl">Years in delivery &amp; business analysis</span></div>
+        <div class="row"><span class="num">55+</span><span class="lbl">Jurisdictions onboarded to regulatory programmes</span></div>
+        <div class="row"><span class="num">32</span><span class="lbl">Countries across delivered programmes</span></div>
+      </div>
+    </div>
+
+    <div class="intro-block" id="profile">
+      <p class="reveal">Pradeep leads delivery and carries out the business analysis behind it as one continuous discipline, not two roles handed off between people. Over 22 years he has owned large-scale regulatory, technology, and financial-crime programmes across 55+ jurisdictions and 32 countries — the same person who runs Go/No-Go governance with country stakeholders also sits in the requirements workshop, which is why his programmes rarely lose meaning in translation between business and technology.</p>
+      <p class="reveal">That approach has carried him through financial crime compliance, AI governance, and cloud regulatory approval work inside some of banking's most highly regulated environments — establishing program governance, running Agile and hybrid delivery, owning budgets and forecasts, and holding cross-functional working groups to on-time, on-budget go-lives.</p>
+      <div class="cred-line reveal">
+        <span>PMP®</span><span>PRINCE2®</span><span>Certified AI Business Analyst</span>
+      </div>
+    </div>
+
+    <section id="timeline">
+      <div class="sec-label">02 — Career Timeline</div>
+      <h2 class="sec-title">Sixteen years, four disciplines, one throughline</h2>
+
+      <div class="timeline reveal" id="timelineDesktop">
+        <div class="timeline-axis"><div class="fill" id="tlFill"></div></div>
+        <div class="timeline-points">
+          <div class="tpoint"><span class="marker"></span><div class="tpoint-label"><div class="tpoint-year">2004</div><div class="tpoint-role">Technical Support Executive</div><div class="tpoint-org">Hewlett Packard</div></div></div>
+          <div class="tpoint"><span class="marker"></span><div class="tpoint-label"><div class="tpoint-year">2008</div><div class="tpoint-role">PMO / Project Management Consultant</div><div class="tpoint-org">IBM, Accenture &amp; others</div></div></div>
+          <div class="tpoint"><span class="marker"></span><div class="tpoint-label"><div class="tpoint-year">2018</div><div class="tpoint-role">Business Analyst</div><div class="tpoint-org">HSBC — RegMap, 55 countries</div></div></div>
+          <div class="tpoint"><span class="marker"></span><div class="tpoint-label"><div class="tpoint-year">2025</div><div class="tpoint-role">Business Operations Analyst</div><div class="tpoint-org">The Good Samaritan Society</div></div></div>
+          <div class="tpoint"><span class="marker"></span><div class="tpoint-label"><div class="tpoint-year">2025 →</div><div class="tpoint-role">Senior BA &amp; Delivery Lead</div><div class="tpoint-org">HSBC — UCM v2.0, ASP region</div></div></div>
+        </div>
+      </div>
+
+      <div class="timeline-mobile">
+        <div class="tm-row"><div class="tm-year">2004</div><div><div class="tm-role">Technical Support Executive</div><div class="tm-org">Hewlett Packard</div></div></div>
+        <div class="tm-row"><div class="tm-year">2008</div><div><div class="tm-role">PMO / Project Management Consultant</div><div class="tm-org">IBM, Accenture &amp; others</div></div></div>
+        <div class="tm-row"><div class="tm-year">2018</div><div><div class="tm-role">Business Analyst</div><div class="tm-org">HSBC — RegMap, 55 countries</div></div></div>
+        <div class="tm-row"><div class="tm-year">2025</div><div><div class="tm-role">Business Operations Analyst</div><div class="tm-org">The Good Samaritan Society</div></div></div>
+        <div class="tm-row"><div class="tm-year">2025 →</div><div><div class="tm-role">Senior BA &amp; Delivery Lead</div><div class="tm-org">HSBC — UCM v2.0, ASP region</div></div></div>
+      </div>
+    </section>
+
+    <section id="casestudies" class="tint">
+      <div class="sec-label">03 — Case Studies</div>
+      <h2 class="sec-title">Programmes worth a closer look</h2>
+
+      <div class="case reveal">
+        <div class="case-tag">Case 01 · HSBC · Jun 2025 – Present</div>
+        <h3 class="case-title">UCM v2.0 — ASP Region Rollout</h3>
+        <div class="case-grid">
+          <div><h4>Problem</h4><p>Fragmented financial-crime controls across 18 disparate ASP markets, each with distinct regulatory readiness needs.</p></div>
+          <div><h4>Approach</h4><p>Formed country-specific working groups, ran Agile/hybrid delivery, and built the "Eagle View" global tracker for consolidated visibility.</p></div>
+          <div><h4>Outcome</h4><p>6 markets live, remaining 12 tracking to Q4 2026, with GCP-hosted AI governance approvals secured in parallel.</p></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-tag">Case 02 · HSBC · Oct 2018 – Dec 2023</div>
+        <h3 class="case-title">RegMap — Regulatory Mapping, 55 Countries</h3>
+        <div class="case-grid">
+          <div><h4>Problem</h4><p>Regulatory traceability gaps across a globally distributed risk stewardship network.</p></div>
+          <div><h4>Approach</h4><p>Coordinated daily with 50+ Risk Stewards worldwide, standardising templates and validation checks for data ingestion.</p></div>
+          <div><h4>Outcome</h4><p>~40% gain in regulatory traceability, 95%+ first-time ingestion success, ~30% improvement in data quality.</p></div>
+        </div>
+      </div>
+
+      <div class="case reveal">
+        <div class="case-tag">Case 03 · The Good Samaritan Society · Jan – May 2025</div>
+        <h3 class="case-title">Workforce Operations Modernization</h3>
+        <div class="case-grid">
+          <div><h4>Problem</h4><p>Manual scheduling for a 200+ person workforce was creating payroll errors and planning bottlenecks.</p></div>
+          <div><h4>Approach</h4><p>Redesigned scheduling and resource-allocation workflows and structured documentation systems for records integrity.</p></div>
+          <div><h4>Outcome</h4><p>Streamlined cross-functional coordination with clinical and leadership teams and full privacy-compliant recordkeeping.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="sec-label">04 — Experience</div>
+      <h2 class="sec-title">Roles &amp; Remit</h2>
+
+      <div class="role reveal">
+        <div class="role-head"><div class="role-title">Senior Business Analyst &amp; Delivery Lead, Digital Transformation</div><div class="role-dates">Jun 2025 – Present</div></div>
+        <div class="role-org">HSBC</div>
+        <div class="role-remit">Owns end-to-end rollout of the UCM v2.0 financial crime platform across all ASP markets.</div>
+        <ul>
+          <li><strong>End-to-end delivery.</strong> Owns the UCM v2.0 programme across 18 ASP markets, 6 live with the remaining 12 tracking to Q4 2026, using Agile and hybrid delivery models.</li>
+          <li><strong>Program governance.</strong> Forms and facilitates country-specific working groups across 8 markets per quarter, maintaining milestone tracking in JIRA and delivery artefacts in Confluence.</li>
+          <li><strong>Stakeholder engagement.</strong> Engages weekly with senior stakeholders across 8 countries and 6 Product Owners, coordinating 6 interdependent products and surfacing cross-product risk.</li>
+          <li><strong>Business systems analysis.</strong> Runs country-specific requirements workshops, turning regulatory and operational requirements into project milestones and mockups for Product and IT.</li>
+          <li><strong>AI &amp; cloud governance.</strong> Secures IT, legal, compliance, and risk approvals for GCP-hosted AI-enabled platforms, including EHC and AIRCO submissions.</li>
+          <li><strong>Regulatory onboarding.</strong> Led business readiness and onboarding across 55 jurisdictions, building the "Eagle View" global tracker for consolidated delivery visibility.</li>
+        </ul>
+      </div>
+
+      <div class="role reveal">
+        <div class="role-head"><div class="role-title">Business Operations Analyst</div><div class="role-dates">Jan 2025 – May 2025</div></div>
+        <div class="role-org">The Good Samaritan Society — Taber, Canada</div>
+        <ul>
+          <li>Managed scheduling and resource allocation for a 200+ person workforce, resolving conflicts and supporting payroll and workforce-planning decisions.</li>
+          <li>Coordinated cross-functional meetings and initiatives with Client Services Leads, Site Managers, clinical staff, and senior leadership.</li>
+          <li>Acted as primary point of contact for stakeholder communications, producing data-driven reports and trackers.</li>
+          <li>Managed confidential patient and staff records, designing structured documentation systems for data integrity and privacy compliance.</li>
+        </ul>
+      </div>
+
+      <div class="role reveal">
+        <div class="role-head"><div class="role-title">Business Analyst</div><div class="role-dates">Oct 2018 – Dec 2023</div></div>
+        <div class="role-org">HSBC</div>
+        <ul>
+          <li><strong>RegMap, 55 countries.</strong> Led business analysis for a regulatory mapping platform, improving regulatory traceability by ~40%.</li>
+          <li><strong>Risk Steward coordination.</strong> Coordinated daily with 50+ senior Risk Stewards globally, achieving 95%+ first-time data ingestion success.</li>
+          <li><strong>Data migration.</strong> Managed end-to-end migration of thousands of regulatory records, improving data quality by ~30%.</li>
+          <li>Reduced data inconsistencies by ~25% through validation checks and standardised templates, and cut ingestion failures by ~20% working with Technical Leads.</li>
+          <li>Cut stakeholder issue resolution turnaround by ~30%, and supported data-sharing and cloud outsourcing regulatory initiatives to 100% compliance.</li>
+        </ul>
+      </div>
+
+      <div class="role reveal">
+        <div class="role-head"><div class="role-title">PMO / Project Management Consultant</div><div class="role-dates">Oct 2008 – Oct 2018</div></div>
+        <div class="role-org">IBM · Accenture · Synergy Login Systems · Innovation Associates · HSBC</div>
+        <ul>
+          <li>Managed PMO governance, reporting, and tracking across multiple IT and business transformation programmes.</li>
+          <li>Built executive dashboards and performance metrics enabling faster, better-informed portfolio decisions.</li>
+          <li>Designed standardised PMO processes and governance frameworks, raising baseline delivery quality.</li>
+          <li>Supported budgeting, resource planning, and financial tracking across multiple concurrent projects.</li>
+          <li>Contributed to transformation programmes delivered across multiple global geographies and functions.</li>
+        </ul>
+      </div>
+
+      <div class="role reveal">
+        <div class="role-head"><div class="role-title">Technical Support Executive</div><div class="role-dates">2004 – 2008</div></div>
+        <div class="role-org">Hewlett Packard &amp; other technical roles</div>
+        <ul>
+          <li>Delivered IT helpdesk and user support across a large enterprise site, maintaining high service availability.</li>
+          <li>Managed technical issue resolution across business users and external customers, consistently meeting SLA targets.</li>
+          <li>Built the ticketing, escalation, and service-delivery foundation that underpinned the move into project coordination and business analysis.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="expertise" class="tint">
+      <div class="sec-label">05 — Areas of Expertise</div>
+      <h2 class="sec-title">Core Competencies</h2>
+      <div class="expertise-cols reveal">
+        <div class="expertise-cat">
+          <h3>Delivery &amp; Governance</h3><div class="underline"></div>
+          <ul><li>Delivery leadership</li><li>Program &amp; PMO governance</li><li>Digital transformation</li><li>Financial &amp; budget management</li><li>Agile &amp; hybrid delivery</li><li>Stakeholder management</li></ul>
+        </div>
+        <div class="expertise-cat">
+          <h3>Regulatory &amp; Risk</h3><div class="underline"></div>
+          <ul><li>Regulatory governance</li><li>Financial crime compliance</li><li>Cross-border data regulations</li><li>Regulatory onboarding, 55 jurisdictions</li><li>Cloud outsourcing governance</li></ul>
+        </div>
+        <div class="expertise-cat">
+          <h3>Business Systems Analysis</h3><div class="underline"></div>
+          <ul><li>Requirements &amp; impact analysis</li><li>Data migration &amp; quality</li><li>UAT &amp; release management</li><li>Data governance &amp; privacy</li></ul>
+        </div>
+        <div class="expertise-cat">
+          <h3>AI &amp; Emerging Technology</h3><div class="underline"></div>
+          <ul><li>Certified AI Business Analyst</li><li>AI governance</li><li>AI-SDLC alignment</li><li>AIRCO submissions</li><li>Responsible AI frameworks</li></ul>
+        </div>
+        <div class="expertise-cat">
+          <h3>Tools &amp; Platforms</h3><div class="underline"></div>
+          <ul><li>JIRA · Confluence · Clarity</li><li>MS Project · MS Visio</li><li>Advanced Excel dashboards</li></ul>
+        </div>
+        <div class="expertise-cat">
+          <h3>Methodologies</h3><div class="underline"></div>
+          <ul><li>Scrum &amp; Kanban</li><li>Waterfall &amp; hybrid delivery</li><li>Go/No-Go governance</li><li>Enterprise risk taxonomy</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="credentials">
+      <div class="sec-label">06 — Credentials</div>
+      <h2 class="sec-title">Certifications &amp; Education</h2>
+      <div class="cred-grid reveal">
+        <div class="cred-block">
+          <h3>Certifications</h3><div class="underline"></div>
+          <div class="cred-row"><div><div class="cred-name">PMP®</div><div class="cred-sub">Project Management Professional, PMI</div></div></div>
+          <div class="cred-row"><div><div class="cred-name">PRINCE2®</div><div class="cred-sub">Practitioner</div></div></div>
+          <div class="cred-row"><div><div class="cred-name">Certified AI Business Analyst</div></div></div>
+        </div>
+        <div class="cred-block">
+          <h3>Education</h3><div class="underline"></div>
+          <div class="cred-row"><div><div class="cred-name">Diploma, Project Management &amp; Professional Communication</div><div class="cred-sub">MacEwan University, Canada</div></div><div class="cred-date">2024</div></div>
+          <div class="cred-row"><div><div class="cred-name">Bachelor of Computer Applications (BCA)</div><div class="cred-sub">Osmania University, India</div></div><div class="cred-date">1999–2003</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="closing" id="contact">
+      <div class="sign-rule"></div>
+      <h2>Available for senior delivery &amp; business analysis engagements.</h2>
+      <div class="contact-grid">
+        <div class="contact-item"><span class="lbl">Email</span><a href="mailto:pradeepkvaranasi@gmail.com">pradeepkvaranasi@gmail.com</a></div>
+        <div class="contact-item"><span class="lbl">Phone</span><a href="tel:+15878828795">+1 587 882 8795</a></div>
+        <div class="contact-item"><span class="lbl">LinkedIn</span><a href="https://linkedin.com/in/pradeep-kumar-varanasi" target="_blank" rel="noopener">linkedin.com/in/pradeep-kumar-varanasi</a></div>
+        <div class="contact-item"><span class="lbl">Résumé</span><a href="assets/Pradeep_Kumar_Varanasi_Resume.pdf" download>Download PDF</a></div>
+      </div>
+      <div class="colophon">Pradeep Kumar Varanasi — Senior Delivery Lead &amp; Business Analyst · Profile prepared 2026</div>
+    </div>
+
+  </div>
+</main>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  const tl = document.getElementById('timelineDesktop');
+  if(tl){
+    const io2 = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ document.getElementById('tlFill').style.width = '100%'; io2.unobserve(e.target); } });
+    }, {threshold:0.3});
+    io2.observe(tl);
+  }
+
+  const links = document.querySelectorAll('.raillink');
+  const targets = Array.from(links).map(l=>document.querySelector(l.getAttribute('href')));
+  const io3 = new IntersectionObserver((entries)=>{
+    entries.forEach(entry=>{
+      const idx = targets.indexOf(entry.target);
+      if(entry.isIntersecting && idx>-1){ links.forEach(l=>l.classList.remove('active')); links[idx].classList.add('active'); }
+    });
+  }, {rootMargin:"-40% 0px -50% 0px"});
+  targets.forEach(t=>{ if(t) io3.observe(t); });
+</script>
+
+</body>
+</html>
